@@ -8,4 +8,4 @@ const cartItemSchema = new mongoose.Schema({
 }, { versionKey: false });
 cartItemSchema.index({ userName: 1, productId: 1 }, { unique: true });
 
-module.exports = mongoose.model('CartItem', cartItemSchema);
+module.exports = mongoose.model('CartItems', cartItemSchema);

@@ -2,7 +2,8 @@
 
 Backend REST API built with Node.js, Express and MongoDB. It provides product, shopping cart and order management with validation and consistent JSON error responses.
 
-## Setup
+## Setup of project
+
 
 1. Install Node.js 18 or newer and MongoDB (local MongoDB or an Atlas database).
 2. Run `npm install` in this folder.
